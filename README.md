@@ -190,11 +190,6 @@ Instead of repeatedly scanning a directory, the program uses Linux `inotify` to 
 
 ---
 
-## Project Report
-
-A detailed project report containing the project description, features, workflow, system calls, limitations, and screenshots is included in this repository.
-
----
 
 ## Course Information
 
